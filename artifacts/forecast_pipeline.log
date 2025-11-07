@@ -1,0 +1,15 @@
+2025-11-07 14:28:15,763 - INFO - ==============================================
+2025-11-07 14:28:15,764 - INFO -   SCHEDULER ACTIVATED: 2025-11-07 14:28:15
+2025-11-07 14:28:15,764 - INFO - ==============================================
+2025-11-07 14:28:15,764 - INFO - Starting data fetch and aggregation...
+2025-11-07 14:28:15,772 - INFO - Data ready. Total unique years: 30.
+2025-11-07 14:28:15,772 - INFO - Initiating automated stream_and_refit...
+2025-11-07 14:28:15,775 - INFO - Existing model loaded. Old R² against new data: -0.0338
+2025-11-07 14:28:15,781 - INFO - --- MLOps Refit Success ---
+  Total Retrain Time: 0.01 seconds
+  Total Data Points Used: 30
+  New Model R² Score: 0.0800
+  New Model RMSE: 6971.91 Mt
+  R² Change (Improvement is positive): 0.1139
+
+2025-11-07 14:28:15,785 - INFO - ⭐ Business Insight: Key Forecast for 2040 is 4862.70 Mt.
